@@ -163,17 +163,18 @@
 							<span class="image left"><img src="uploads/dbs.png" alt="" /></span>
 							Treatment-resistant behavioral disorders in patients for whom therapy and medication didn’t help may be successfully treated with deep brain stimulation (DBS).
 							The success of DBS relies on the knowledge of where, when, and how the stimulation should be administered.
-							To address these questions, models of neural activity have been proposed, however, their performance is often limited because practitioners rarely have expertise both in machine learning and biomedical signal processing.
-							To address this gap, we combined the best practices from these two fields.
+							To address these questions, models of neural activity have been proposed, however, their performance is often limited.
+							To address this gap, we combined the best practices from machine learning and biomedical signal processing.
 							First, we show that models’ generalization abilities predominantly depend on the signal cleaning pipeline.
-							Second, we show that, in clinically relevant low-data regimes, the models' accuracy can be boosted with self-supervised learning.
+							Second, we show that, in clinically relevant low-data regimes, the models' accuracy can be boosted with selection of architectural priors.
 							Together, we introduce an automatic data-cleaning framework and a series of deep-learning models that generalize across settings.
 							Our models helped to identify the biomarkers for the obsessive-compulsive disorder (OCD) and paved the way to the modeling of the therapeutic targets for DBS.
+							| <i><a href="https://www.medrxiv.org/content/10.64898/2026.10.19.26365556v1.full.pdf">paper</a></i>
 						</p>
 						</div>
 						</div>
 
-						<!--<div class="project-slide">
+						<div class="project-slide">
 						<div class="content align-left">
 
 						<h4 class="align-center"><b>Time series: </b>capturing data's generative processes</h4>
@@ -183,7 +184,7 @@
 							Here we address three facets of the challenge: data representation, domain structure, and model evaluation.
 							For efficient data representation, we build an encoder that couples large handcrafted feature sets with data-driven feature selection.
 							To capture domain structure, we extend this encoder with cross-channel attention.
-							For evaluation, we view time series as instantiations of noisy generative processes, extend the model with diffusion, and adapt a minimum-over-N metric, previously used in stochastic trajectory modeling.
+							For evaluation, we view time series as instantiations of noisy generative processes and extend the model with diffusion.
 							Our model achieves SOTA across 100+ benchmarks, establishes the stochastic nature of these benchmarks, and yields biologically relevant predictions on neural data.
 							Together, these contributions unite efficient representations, domain-informed architectural priors, and distributional evaluation into a single framework for principled general-purpose time-series modeling.
 							| <i><a href="https://arxiv.org/abs/2512.24898">paper</a></i>
@@ -191,7 +192,7 @@
 							| <i><a href="https://www.youtube.com/watch?v=Of5Ot56hfVs">podcast</a></i>
 						</p>
 						</div>
-						</div>-->
+						</div>
 
 						<div class="project-slide">
 						<div class="content align-left">
@@ -264,7 +265,7 @@
 								<li>Co-leading the design of forecasters for deterministic, stochastic, and multivariate time series;</li>
 								<li>Applying these models to identify biomarkers and therapeutic targets across patient groups.</li>
 							</ul>
-							<p><a href="#work-penn" class="smooth-scroll">Publications:</a> 2 co-last-author (incl. NeurIPS BrainBodyFM Spotlight); 4 co-last-author in submission</p>
+							<p><a href="#work-penn" class="smooth-scroll">5 publications</a>, including 2x ICLR and a NeurIPS BrainBodyFM Spotlight</p>
 						</div>
 					</section>
 
@@ -285,7 +286,7 @@
 								<li>Co-developed approaches to compressibility and self-assembly of neural network models;</li>
 								<li>Worked on the function of olfactory receptors and the structure of olfactory connectivity.</li>
 							</ul>
-							<p><a href="#work-cshl" class="smooth-scroll">Publications:</a> 5 first-author (incl. 2 NeurIPS and 2 PNAS), 2 co-authored (incl. ICML)</p>
+							<p><a href="#work-cshl" class="smooth-scroll">7 publications</a>, including 2x NeurIPS, ICML, and 2x PNAS</p>
 						</div>
 					</section>
 
@@ -306,7 +307,7 @@
 								<li>Used these pipelines to study how antidepressants, development, and radiation affect neurogenesis;</li>
 								<li>The pipelines are now used in studies of traumatic brain injury and neurodegenerative disorders.</li>
 							</ul>
-							<p><a href="#work-mipt" class="smooth-scroll">Publications:</a> 2 first-author and 2 co-authored; led to a body of follow-up research.</p>
+							<p><a href="#work-mipt" class="smooth-scroll">4 publications</a>; led to a body of follow-up research.</p>
 						</div>
 					</section>
 
@@ -342,8 +343,8 @@
 						</header>
 						<div class="content">
 							<header>
-								<h4><b><a href="https://">Personalized network biomarkers of deep brain stimulation response in obsessive-compulsive disorder</a></b></h4>
-								<p>In preparation | <a href="javascript:($('#ocd_trial').slideToggle('slow'))(jQuery)">summary</a></p>
+								<h4><b><a href="https://www.medrxiv.org/content/10.64898/2026.10.19.26365556v1.full.pdf">Personalized network biomarkers of deep brain stimulation response in obsessive-compulsive disorder</a></b></h4>
+								<p>medRxiv, 2026 | Seilheimer, R.,* Vardalakis, N.,* ..., <b>Shuvaev, S.,</b> ..., Pesaran, B., Halpern, C., Scangos, K. | <a href="javascript:($('#ocd_trial').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
 							<p id="ocd_trial" style="display:none;">Patient condition in treatment-resistant OCD can be improved with deep brain stimulation.
 								To identify the stimulation targets and biomarkers, we developed a robust automatic data processing pipeline.
@@ -378,21 +379,21 @@
 							</header>
 							<p id="meld" style="display:none;">We argue that time-series datasets represent instantiations of noisy generative processes.
 								We model these processes with diffusion and introduce the minimum-over-N metric from CV for evaluation.
-								We identify nonzero uncertainty of standard benchmarks, which calls for their distributional modeling.</p>
+								We identify nonzero uncertainty of standard benchmarks, which calls for their distributional modeling.</p>-->
 
 							<header>
 								<h4><b><a href="https://">SCRyER: A scalable framework for forecasting neural population activity</a></b></h4>
-								<p>In submission | Chen, Z., Kwak, S., Andre, A., Knight, I., Ma, W., Pesaran, B., <b>Shuvaev, S.,</b> Dyer, E. | <a href="javascript:($('#scryer').slideToggle('slow'))(jQuery)">summary</a></p>
+								<p>ICLR, 2027 | Chen, Z., Kwak, S., Andre, A., Knight, I., Ma, W., Pesaran, B., <b>Shuvaev, S.,</b> Dyer, E. | <a href="javascript:($('#scryer').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
 							<p id="scryer" style="display:none;">Neural activity has several distinct properties: signal structure is shared across channels, events have stereotyped shape, events are sparse.
 								To account for these properties, we use attention, matching feature sets, and stratification, leading to biologically relevant predictions.</p>
 
 							<header>
 								<h4><b><a href="https://">MuLTA: Multi-level transport alignment for time-series domain generalization</a></b></h4>
-								<p>In submission | Ma, W., Chen, Z., Liu, R., <b>Shuvaev, S.,</b> Dyer, E  | <a href="javascript:($('#multa').slideToggle('slow'))(jQuery)">summary</a></p>
+								<p>ICLR, 2027 | Ma, W., Chen, Z., Liu, R., <b>Shuvaev, S.,</b> Dyer, E  | <a href="javascript:($('#multa').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
 							<p id="multa" style="display:none;">Time-series data can come from devices with different properties. To jointly use such data, it should be unified for the model training.
-								We view this as an optimal transport problem, leading to improved domain generalization across clinically relevant biosignal benchmarks.</p>-->
+								We view this as an optimal transport problem, leading to improved domain generalization across clinically relevant biosignal benchmarks.</p>
 						</div>
 					</section>
 

@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Sergey Shuvaev | AI & Neuro</title>
+		<title>Sergey Shuvaev | Machine Learning Scientist</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -118,17 +118,12 @@
 					<h2><b>Sergey Shuvaev, Ph.D.</b></h2>
 				</head>
 				<p>
-					My research focuses on building AI models of the brain and behavior. Toward this goal, I combine computational neuroscience and machine learning.
-					At the <a href="https://www.upenn.edu/">University of Pennsylvania</a>, I build neuro-AI models for better clinical outcomes in behavioral disorders.
-
-					I hold a B.Sc., M.Sc., and Ph.D. in Applied Mathematics and Physics from the Moscow Institute of Physics and Technology.
-					My Ph.D. focused on machine-learning models of behavior, which I designed in residence at <a href="http://cshl.edu">Cold Spring Harbor Laboratory</a>.
-					My B.Sc. comprised developing computer-vision pipelines for neuroimaging. During my M.Sc., I complemented my computational background with experience in electrical engineering.
-
-					My work led to <a href="https://scholar.google.com/citations?user=2u5O9OwAAAAJ">15+ publications with 200+ citations</a>;
-					it was featured in <a href="https://nautil.us/the-doctor-will-sniff-you-now-238116/">Nautilus</a>, <a href="https://www.spectrumnews.org/news/a-stop-motion-movie-of-the-whole-brain-starring-new-neurons/">Spectrum</a>, and <a href="https://www.eye-on.ai/podcast-021">Eye on AI</a>.
-					I was honored to be selected as a PennAI Fellow (Postdoctoral), a Swartz Fellow (Ph.D.), an Alexandrov Scholar (M.Sc.), and an Abramov and Frolov Scholar (B.Sc.).
-					My service as a reviewer (ICML, ICLR, NeurIPS) was recognized with 5+ Top Reviewer awards.
+					<b>Machine learning scientist: time-series forecasting, biosignal decoding, preference modeling</b><br>
+					I build machine learning models that forecast time series, decode biosignals, and infer preferences from choices.
+					At the <a href="https://www.upenn.edu/">University of Pennsylvania</a>, I co-led work on long-horizon time-series forecasting and, with clinicians, built decoders of intracranial recordings that transfer across days, tasks, and patients.
+					At <a href="http://cshl.edu/">Cold Spring Harbor Laboratory</a>, where I did my PhD research (math and physics), I modeled decisions with reinforcement learning and game theory.
+					My work has led to <a href="https://scholar.google.com/citations?user=2u5O9OwAAAAJ">15+ publications</a> in venues including NeurIPS, ICML, ICLR, and PNAS (250+ citations).
+					My contributions have been recognized with the PennAI and Swartz fellowships, Area Chair appointments at ICLR and ICML, and five Top Reviewer Awards.
 				</p>
 				<ul class="icons">
 					<li><a href="mailto:sergey.a.shuvaev@gmail.com" class="icon style2 fa-envelope"></a></li>
@@ -158,38 +153,13 @@
 						<div class="project-slide">
 						<div class="content align-left">
 
-						<h4 class="align-center"><b>Biosignals: </b>generalizeable models of neural activity in behavioral disorders</h4>
-						<p>
-							<span class="image left"><img src="uploads/dbs.png" alt="" /></span>
-							Treatment-resistant behavioral disorders in patients for whom therapy and medication didn’t help may be successfully treated with deep brain stimulation (DBS).
-							The success of DBS relies on the knowledge of where, when, and how the stimulation should be administered.
-							To address these questions, models of neural activity have been proposed, however, their performance is often limited.
-							To address this gap, we combined the best practices from machine learning and biomedical signal processing.
-							First, we show that models’ generalization abilities predominantly depend on the signal cleaning pipeline.
-							Second, we show that, in clinically relevant low-data regimes, the models' accuracy can be boosted with selection of architectural priors.
-							Together, we introduce an automatic data-cleaning framework and a series of deep-learning models that generalize across settings.
-							Our models helped to identify the biomarkers for the obsessive-compulsive disorder (OCD) and paved the way to the modeling of the therapeutic targets for DBS.
-							| <i><a href="https://www.medrxiv.org/content/10.64898/2026.10.19.26365556v1.full.pdf">paper</a></i>
-						</p>
-						</div>
-						</div>
-
-						<div class="project-slide">
-						<div class="content align-left">
-
-						<h4 class="align-center"><b>Time series: </b>capturing data's generative processes</h4>
+						<h4 class="align-center"><b>Time series:</b> long-horizon forecasting</h4>
 						<p>
 							<span class="image left"><img src="uploads/prism.png" alt="" /></span>
-							Time-series forecasting is crucial for decision-making across domains. As an active research area, it’s aimed at models that faithfully capture the data's generative processes.
-							Here we address three facets of the challenge: data representation, domain structure, and model evaluation.
-							For efficient data representation, we build an encoder that couples large handcrafted feature sets with data-driven feature selection.
-							To capture domain structure, we extend this encoder with cross-channel attention.
-							For evaluation, we view time series as instantiations of noisy generative processes and extend the model with diffusion.
-							Our model achieves SOTA across 100+ benchmarks, establishes the stochastic nature of these benchmarks, and yields biologically relevant predictions on neural data.
-							Together, these contributions unite efficient representations, domain-informed architectural priors, and distributional evaluation into a single framework for principled general-purpose time-series modeling.
-							| <i><a href="https://arxiv.org/abs/2512.24898">paper</a></i>
-							| <i><a href="https://valeman.substack.com/p/prism-and-the-quiet-collapse-of-the">blog</a></i>
-							| <i><a href="https://www.youtube.com/watch?v=Of5Ot56hfVs">podcast</a></i>
+							Long-horizon forecasting benefits from fine-grained features, but increasing their number leads to overfitting.
+							To address this problem, I co-led PRISM (<a href="https://arxiv.org/abs/2512.24898">arXiv 2025</a>), a model that computes wavelet features at multiple time scales and weights them by their learned importance.
+							With this approach, PRISM achieved the lowest error in 17 of 32 benchmark settings, compared to 9 for the next-best model.
+							Building on PRISM, I co-authored SCRyER (ICLR 2027), which uses attention across neurons to forecast the activity of neural populations and outperforms the strongest baselines in this task.
 						</p>
 						</div>
 						</div>
@@ -197,16 +167,14 @@
 						<div class="project-slide">
 						<div class="content align-left">
 
-						<h4 class="align-center"><b>Multi-agent decision-making: </b>normative theory of conflict</h4>
+						<h4 class="align-center"><b>Biosignals:</b> decoding across days, tasks, and patients</h4>
 						<p>
-							<span class="image left"><img src="uploads/conflict.png" alt="" /></span>
-							Social conflict is a survival mechanism leading to normal and pathological behaviors. To understand the principles of social conflict, we used behavioral and neural data from mice advancing through its stages.
-							We modeled their interactions as a normal-form game to define the optimal actions and used Bayesian inference to account for partial observability.
-							With our model and behavioral data, we formed and validated hypotheses about the reward schedule, information availability, and evidence accumulation corresponding to conflict behaviors.
-							We found that the animals’ actions were consistent with the first-level Theory of Mind (1-ToM) where agents maintain “primary” beliefs about the strengths and “secondary” beliefs about the beliefs of their opponents.
-							We further found that the 1-ToM beliefs – the latent variables in our model – are significantly correlated with patterns of neural activity, unexplained by other task variables.
-							Overall, our work offers a robust biologically-informed model of social conflict and a framework for future studies of social behaviors in partially observable settings.
-							| <i><a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/8ec61d4084443d29c9e47ac60f9aea31-Abstract-Conference.html">paper</a></i>
+							<span class="image left"><img src="uploads/dbs.png" alt="" /></span>
+							Decoders of intracranial recordings are typically calibrated for each patient, since electrode locations and signal statistics differ across patients and days.
+							To avoid this calibration, I worked with clinicians to develop a zero-shot decoder, which uses optimal transport to align recordings from a new patient with those from previous patients.
+							In obsessive-compulsive disorder, where our clinical study linked prefrontal gamma activity to symptoms (<a href="https://www.medrxiv.org/content/10.64898/2026.10.19.26365556v1.full.pdf">medRxiv 2026</a>),
+							this decoder achieved an AUROC of 0.82 across days, 0.73 across patients, and 0.68 across tasks (preliminary results).
+							The decoder can run in real time on a single CPU core.
 						</p>
 						</div>
 						</div>
@@ -214,17 +182,13 @@
 						<div class="project-slide">
 						<div class="content align-left">
 
-						<h4 class="align-center"><b>Single-agent decision-making: </b>algorithmic basis of stay-or-leave decisions</h4>
+						<h4 class="align-center"><b>Preference modeling:</b> reinforcement learning and game theory</h4>
 						<p>
 							<span class="image left"><img src="uploads/foraging.png" alt="" /></span>
-							Individuals choose whether to maintain the status quo or to pursue better options. Multiple models have been proposed to explain such choices; however, new evidence has revealed their inconsistency with data.
-							To bridge this gap, we compared behavioral data to predictions of reinforcement learning (RL) models. We show that stay-or-leave decisions are non-Markovian.
-							We find that, provided the state history, these choices are consistent with R-learning but not with V- or Q-learning.
-							We further show that R-learning converges to a leaky version of the marginal value theorem (MVT), a classical result from optimal control theory.
-							The leaky MVT posits that R-learning agents leave depleting resources when reward falls below its leaky average, which, we argue, is Bayes optimal in dynamic natural environments.
-							The leaky average can be computed with a single recurrent neuron, enabling compute-efficient implementation of the decision rule.
-							Overall, our work links RL, optimal control, and Bayesian inference to describe a learning algorithm, a decision rule, and a rationale for stay-or-leave choices.
-							| <i><a href="https://proceedings.neurips.cc/paper/2020/hash/da97f65bd113e490a5fab20c4a69f586-Abstract.html">paper</a></i>
+							Priors from cognitive science can improve models of preferences and decisions. In two first-author papers, I developed such models using behavioral data from mice.
+							For single-agent decisions, I hypothesized that rewards are evaluated relative to their recent average.
+							The decision rule of the resulting average-reward reinforcement learning model explained stay-or-leave choices better than the classic rule (ΔAIC = −67; <a href="https://proceedings.neurips.cc/paper/2020/hash/da97f65bd113e490a5fab20c4a69f586-Abstract.html">NeurIPS 2020</a>).
+							For social decisions, I developed a Bayesian game in which each agent infers the beliefs of its opponent, thus forming a Theory of Mind (ΔNLL = 0.44, q < 10⁻⁵; <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/8ec61d4084443d29c9e47ac60f9aea31-Abstract-Conference.html">NeurIPS 2023</a>).
 						</p>
 						</div>
 						</div>
@@ -258,12 +222,11 @@
 							<header>
 								<h4><b>Postdoctoral Researcher</b> (Mar 2025 - present)</h4>
 							</header>
-							<p>I develop neuro-AI foundation models of neural and behavioral dynamics for brain-machine interfaces
-							toward improved clinical outcomes in behavioral disorders.</p>
+							<p>I develop machine learning models for time-series forecasting and biosignal decoding.</p>
 							<ul>
-								<li>Developing foundation models of neural activity that generalize to new days, tasks, and patients;</li>
-								<li>Co-leading the design of forecasters for deterministic, stochastic, and multivariate time series;</li>
-								<li>Applying these models to identify biomarkers and therapeutic targets across patient groups.</li>
+								<li>Co-leading the design of long-horizon forecasters for multivariate and stochastic time series;</li>
+								<li>Developing zero-shot decoders of intracranial recordings that transfer across days, tasks, and patients;</li>
+								<li>Collaborating with clinicians to track symptoms of obsessive-compulsive disorder from neural activity.</li>
 							</ul>
 							<p><a href="#work-penn" class="smooth-scroll">5 publications</a>, including 2x ICLR and a NeurIPS BrainBodyFM Spotlight</p>
 						</div>
@@ -278,13 +241,13 @@
 						</header>
 						<div class="content">
 							<header>
-								<h4><b>Postdoctoral Researcher</b> (Nov 2022 - Feb 2025), <b>Student in Residence</b> (Jul 2016 - Oct 2022)</h4>
+								<h4><b>Postdoctoral Researcher</b> (Nov 2022 - Feb 2025), <b>PhD Researcher</b> (Jul 2016 - Oct 2022)</h4>
 							</header>
-							<p>Used machine-learning approaches to develop normative models of reward-driven behaviors and relate them to neuronal activity observed in the brain.</p>
+							<p>I developed machine learning models of decision-making and methods for neural network compression.</p>
 							<ul>
-								<li>Developed data-driven models of sequential decision-making, motivation, and conflict;</li>
-								<li>Co-developed approaches to compressibility and self-assembly of neural network models;</li>
-								<li>Worked on the function of olfactory receptors and the structure of olfactory connectivity.</li>
+								<li>Modeled individual and social decisions with reinforcement learning and game theory;</li>
+								<li>Developed frameworks for compressing neural networks with weight-generating hypernetworks;</li>
+								<li>Co-developed convolutional models that predict odor perception from molecular structure.</li>
 							</ul>
 							<p><a href="#work-cshl" class="smooth-scroll">7 publications</a>, including 2x NeurIPS, ICML, and 2x PNAS</p>
 						</div>
@@ -299,30 +262,14 @@
 						</header>
 						<div class="content">
 							<header>
-								<h4><b>Research Associate</b> (Jul 2016 - Dec 2018), <b>Research Assistant</b> (Jan 2012 - Jun 2016)</h4>
+								<h4><b>Research Assistant</b> (Jan 2012 - Jun 2016)</h4>
 							</header>
-							<p>Designed computer-vision models to identify brain-wide changes in neuronal populations during brain development and neurodegenerative disorders.</p>
+							<p>I developed computer-vision software for 3D brain imaging.</p>
 							<ul>
-								<li>Developed pipelines for microscopy, detection, and alignment of brain-wide cell populations;</li>
-								<li>Used these pipelines to study how antidepressants, development, and radiation affect neurogenesis;</li>
-								<li>The pipelines are now used in studies of traumatic brain injury and neurodegenerative disorders.</li>
+								<li>In collaboration with practitioners, developed tools for 3D cell detection and brain registration;</li>
+								<li>Applied these tools to quantify changes in cell populations in the brain across experimental conditions.</li>
 							</ul>
-							<p><a href="#work-mipt" class="smooth-scroll">4 publications</a>; led to a body of follow-up research.</p>
-						</div>
-					</section>
-
-					<!-- KI -->
-					<section>
-						<header>
-							<h3>Kurchatov Institute</h3>
-							<b>Superconductivity Department</b><br>
-							<i>Moscow, Russia</i>
-						</header>
-						<div class="content">
-							<header>
-								<h4><b>Research Assistant</b> (Aug 2013 - Jul 2015)</h4>
-							</header>
-							<p>Developed numerical models and worked towards measurements of electrical and thermal properties of high-current superconductive cables to pursue requirement-based design.</p>
+							<p><a href="#work-mipt" class="smooth-scroll">4 publications</a>.</p>
 						</div>
 					</section>
 				</div>
@@ -335,29 +282,6 @@
 				<h2>Publications</h2>
 				<h3 class="align-center" id="work-penn"><u>University of Pennsylvania</u></h3>
 				<div class="index align-left">
-
-					<!-- Electrophysiology -->
-					<section>
-						<header>
-							<h3>Biosignals</h3>
-						</header>
-						<div class="content">
-							<header>
-								<h4><b><a href="https://www.medrxiv.org/content/10.64898/2026.10.19.26365556v1.full.pdf">Personalized network biomarkers of deep brain stimulation response in obsessive-compulsive disorder</a></b></h4>
-								<p>medRxiv, 2026 | Seilheimer, R.,* Vardalakis, N.,* ..., <b>Shuvaev, S.,</b> ..., Pesaran, B., Halpern, C., Scangos, K. | <a href="javascript:($('#ocd_trial').slideToggle('slow'))(jQuery)">summary</a></p>
-							</header>
-							<p id="ocd_trial" style="display:none;">Patient condition in treatment-resistant OCD can be improved with deep brain stimulation.
-								To identify the stimulation targets and biomarkers, we developed a robust automatic data processing pipeline.
-								The processed data has allowed us to identify the disorder-related networks in the brain.</p>
-
-							<header>
-								<h4><b><a href="https://openreview.net/pdf?id=CdP8Y4K4fz">A scalable self-supervised method for modeling human intracranial recordings during natural behavior</a></b></h4>
-								<p>NeurIPS BrainBodyFM <b>Spotlight</b>, 2025 | Mahato, S.*, Xiao, J.*, ..., Beauchamp, M., Pesaran, B., <b>Shuvaev, S.,</b> Dyer, E  | <a href="javascript:($('#charmander').slideToggle('slow'))(jQuery)">summary</a></p>
-							</header>
-							<p id="charmander" style="display:none;">Inpatient brain recordings and reports remain sparse to minimize the burden on patients. This requires additional modeling considerations.
-								We show that self-supervised learning of brain activity plus finetuning on behavioral data best captures the neural counterparts of behavior.</p>
-						</div>
-					</section>
 
 					<!-- Time series -->
 					<section>
@@ -372,28 +296,44 @@
 							<p id="prism" style="display:none;">Time series are well-modeled in the wavelet domain, however, higher precision requires exponentially more features.
 								To prevent overfitting, we propose an encoder that combines wavelet features with importance scoring.
 								Our encoder shows SOTA results on the majority of 100+ tested datasets.</p>
-							
-							<!--<header>
-								<h4><b><a href="https://">MeLD: Mixtures of localized diffusion processes for time series forecasting</a></b></h4>
-								<p>In submission | Chen, Z., Andre, A., Ma, W., Knight, I., Azabou, M., Wu, A., <b>Shuvaev, S.,</b> Dyer, E. | <a href="javascript:($('#meld').slideToggle('slow'))(jQuery)">summary</a></p>
-							</header>
-							<p id="meld" style="display:none;">We argue that time-series datasets represent instantiations of noisy generative processes.
-								We model these processes with diffusion and introduce the minimum-over-N metric from CV for evaluation.
-								We identify nonzero uncertainty of standard benchmarks, which calls for their distributional modeling.</p>-->
 
 							<header>
-								<h4><b><a href="https://">SCRyER: A scalable framework for forecasting neural population activity</a></b></h4>
+								<h4><b>SCRyER: A scalable framework for forecasting neural population activity</b></h4>
 								<p>ICLR, 2027 | Chen, Z., Kwak, S., Andre, A., Knight, I., Ma, W., Pesaran, B., <b>Shuvaev, S.,</b> Dyer, E. | <a href="javascript:($('#scryer').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
 							<p id="scryer" style="display:none;">Neural activity has several distinct properties: signal structure is shared across channels, events have stereotyped shape, events are sparse.
 								To account for these properties, we use attention, matching feature sets, and stratification, leading to biologically relevant predictions.</p>
 
 							<header>
-								<h4><b><a href="https://">MuLTA: Multi-level transport alignment for time-series domain generalization</a></b></h4>
+								<h4><b>MuLTA: Multi-level transport alignment for time-series domain generalization</b></h4>
 								<p>ICLR, 2027 | Ma, W., Chen, Z., Liu, R., <b>Shuvaev, S.,</b> Dyer, E  | <a href="javascript:($('#multa').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
 							<p id="multa" style="display:none;">Time-series data can come from devices with different properties. To jointly use such data, it should be unified for the model training.
 								We view this as an optimal transport problem, leading to improved domain generalization across clinically relevant biosignal benchmarks.</p>
+						</div>
+					</section>
+
+					<!-- Electrophysiology -->
+					<section>
+						<header>
+							<h3>Biosignals</h3>
+						</header>
+						<div class="content">
+							<header>
+								<h4><b><a href="https://www.medrxiv.org/content/10.64898/2026.10.19.26365556v1.full.pdf">Patient-specific subnetwork connectivity predicts DBS response in OCD</a></b></h4>
+								<p>medRxiv, 2026 | Seilheimer, R.,* Vardalakis, N.,* ..., <b>Shuvaev, S.,</b> ..., Pesaran, B., Halpern, C., Scangos, K. | <a href="javascript:($('#ocd_trial').slideToggle('slow'))(jQuery)">summary</a></p>
+
+							</header>
+							<p id="ocd_trial" style="display:none;">Patient condition in treatment-resistant OCD can be improved with deep brain stimulation.
+								To identify the stimulation targets and biomarkers, we developed a robust automatic data processing pipeline.
+								The processed data has allowed us to identify the disorder-related networks in the brain.</p>
+
+							<header>
+								<h4><b><a href="https://openreview.net/pdf?id=CdP8Y4K4fz">A scalable self-supervised method for modeling human intracranial recordings during natural behavior</a></b></h4>
+								<p>NeurIPS BrainBodyFM <b>Spotlight</b>, 2025 | Mahato, S.*, Xiao, J.*, ..., Beauchamp, M., Pesaran, B., <b>Shuvaev, S.,</b> Dyer, E  | <a href="javascript:($('#charmander').slideToggle('slow'))(jQuery)">summary</a></p>
+							</header>
+							<p id="charmander" style="display:none;">Inpatient brain recordings and reports remain sparse to minimize the burden on patients. This requires additional modeling considerations.
+								We show that self-supervised learning of brain activity plus finetuning on behavioral data best captures the neural counterparts of behavior.</p>
 						</div>
 					</section>
 
@@ -430,44 +370,14 @@
 						</div>
 					</section>
 
-					<!-- Olfaction -->
-					<section>
-						<header>
-							<h3>Chemosensation</h3>
-						</header>
-						<div class="content">
-							<header>
-								<h4><b><a href="https://">Modeling odor transport from jar to receptors</a></b></h4>
-								<p>In preparation | <a href="javascript:($('#odor_transport').slideToggle('slow'))(jQuery)">summary</a></p>
-							</header>
-							<p id="odor_transport" style="display:none;">Odor perception is hard to model because it's highly nonlinear and the data is sparse.
-								Here we use physics and chemistry to model the odor transport all the way to the nervous system.
-								We use these approximated neural inputs in deep learning and show improvement in predicting odor percepts.</p>
-
-							<header>
-								<h4><b><a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1012379">The primacy model and the structure of olfactory space</a></b></h4>
-								<p>PLOS Comp Bio, 2024 | Giaffar, H., <b>Shuvaev, S.,</b> Rinberg, D., and Koulakov, A. | <a href="javascript:($('#primacy').slideToggle('slow'))(jQuery)">summary</a></p>
-							</header>
-							<p id="primacy" style="display:none;">The perceived smell identity doesn't change with an increase in odor concentration despite new cells firing in the brain. How is it represented?
-							We show that the odor identity is encoded in groups of first-responding cells and that the wiring of the fruit fly's brain supports the processing of this code.</p>
-
-							<header>
-								<h4><b><a href="https://proceedings.mlr.press/v97/tran19b.html">DeepNose: Using artificial neural networks to represent the space of odorants</a></b></h4>
-								<p>ICML, 2019 | Tran, N., Kepple, D., <b>Shuvaev, S.,</b> and Koulakov, A. | <a href="javascript:($('#deepnose').slideToggle('slow'))(jQuery)">summary</a></p>
-							</header>
-							<p id="deepnose" style="display:none;">How to predict smell knowing the molecular structure of an odorant? In human, odorants hit the smell receptors at various angles exposing various features of the molecule.
-							We reproduced this scheme in a convolutional network to set the state-of-the-art for odor classification performance.</p>											
-						</div>
-					</section>
-
 					<!-- Hypernetworks -->
 					<section>
 						<header>
-							<h3>Hypernetworks</h3>
+							<h3>Model compression</h3>
 						</header>
 						<div class="content">
 							<header>
-								<h4><b><a href="https://">Training hypernetworks at scale</a></b></h4>
+								<h4><b>Training hypernetworks at scale</b></h4>
 								<p>In preparation | <a href="javascript:($('#hypernetworks').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
 							<p id="hypernetworks" style="display:none;">Hypernetworks reduce a model's parameter count while maintaining its performance.
@@ -487,6 +397,36 @@
 							</header>
 							<p id="network_cloning" style="display:none;">Connections between neurons shape the experience and the innate abilities of a person. How do these connections unfold in the brain of a newborn?
 							Here we propose a theoretical model for such unfolding based on "barcodes" - the unique markers tagging individual neurons with distinct labels.</p>											
+						</div>
+					</section>
+
+					<!-- Olfaction -->
+					<section>
+						<header>
+							<h3>Olfaction</h3>
+						</header>
+						<div class="content">
+							<header>
+								<h4><b>Modeling odor transport from jar to receptors</b></h4>
+								<p>In preparation | <a href="javascript:($('#odor_transport').slideToggle('slow'))(jQuery)">summary</a></p>
+							</header>
+							<p id="odor_transport" style="display:none;">Odor perception is hard to model because it's highly nonlinear and the data is sparse.
+								Here we use physics and chemistry to model the odor transport all the way to the nervous system.
+								We use these approximated neural inputs in deep learning and show improvement in predicting odor percepts.</p>
+
+							<header>
+								<h4><b><a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1012379">The primacy model and the structure of olfactory space</a></b></h4>
+								<p>PLOS Comp Bio, 2024 | Giaffar, H., <b>Shuvaev, S.,</b> Rinberg, D., and Koulakov, A. | <a href="javascript:($('#primacy').slideToggle('slow'))(jQuery)">summary</a></p>
+							</header>
+							<p id="primacy" style="display:none;">The perceived smell identity doesn't change with an increase in odor concentration despite new cells firing in the brain. How is it represented?
+							We show that the odor identity is encoded in groups of first-responding cells and that the wiring of the fruit fly's brain supports the processing of this code.</p>
+
+							<header>
+								<h4><b><a href="https://proceedings.mlr.press/v97/tran19b.html">DeepNose: Using artificial neural networks to represent the space of odorants</a></b></h4>
+								<p>ICML, 2019 | Tran, N., Kepple, D., <b>Shuvaev, S.,</b> and Koulakov, A. | <a href="javascript:($('#deepnose').slideToggle('slow'))(jQuery)">summary</a></p>
+							</header>
+							<p id="deepnose" style="display:none;">How to predict smell knowing the molecular structure of an odorant? In human, odorants hit the smell receptors at various angles exposing various features of the molecule.
+							We reproduced this scheme in a convolutional network to set the state-of-the-art for odor classification performance.</p>											
 						</div>
 					</section>
 
@@ -520,28 +460,6 @@
 							</header>
 							<p id="microscopy" style="display:none;">Memory and cognition rely on stem cells and their division in the brain. To study stem cells across the brain, we propose using synthetic DNA "letters"
 							that get into newly-divided cells and "click" to small fluorescent molecules, illuminating these cells brain-wide under 3D microscopes.</p>
-						</div>
-					</section>
-
-					<!-- Neurogenesis -->
-					<section>
-						<header>
-							<h3>Neurogenesis</h3>
-						</header>
-						<div class="content">
-							<header>
-								<h4><b><a href="https://">3D topography and dynamics of neurogenic zones in mouse brain</a></b></h4>
-								<p>In preparation | <a href="javascript:($('#development').slideToggle('slow'))(jQuery)">summary</a></p>
-							</header>
-							<p id="development" style="display:none;">How to grasp the dynamics of neurogenesis? Repeated whole-brain microscopy and alignment allow reconstructing stem cell division and migration over time.
-							We used it to find new migratory paths of stem cells in the mouse brain and describe their changes from birth to adulthood.</p>
-
-							<header>
-								<h4><b><a href="https://">Effects of Memantine and Fluoxetine on cell proliferation in adult mouse brain</a></b></h4>
-								<p>In preparation | <a href="javascript:($('#memantine').slideToggle('slow'))(jQuery)">summary</a></p>
-							</header>
-							<p id="memantine" style="display:none;">Antidepressants and cognition-enchansing medicine operate through altering the hippocampal neurogenesis in the brain. How do they act?
-							We characterize the local changes in neurogenesis caused by two popular drugs, offering a stepping stone for future studies of their function.</p>
 
 							<header>
 								<h4><b><a href="https://journals.lww.com/neuroreport/Abstract/2019/05020/Suppressed_neurogenesis_without_cognitive.2.aspx">Suppressed neurogenesis without cognitive deficits: effects of fast neutron irradiation in mice</a></b></h4>

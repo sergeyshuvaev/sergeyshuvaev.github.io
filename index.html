@@ -160,7 +160,7 @@
 
 						<h4 class="align-center"><b>Time series:</b> long-horizon forecasting</h4>
 						<p>
-							<span class="image left"><img src="uploads/prism.png" alt="" /></span>
+							<span class="image left"><img src="uploads/timeseries.png" alt="" /></span>
 							Long-horizon forecasting benefits from fine-grained features, but increasing their number leads to overfitting.
 							To address this problem, I co-led PRISM (<a href="https://arxiv.org/abs/2512.24898">arXiv 2025</a>), a model that computes wavelet features at multiple time scales and weights them by their learned importance.
 							With this approach, PRISM achieved the lowest error in 17 of 32 benchmark settings, compared to 9 for the next-best model.
@@ -174,11 +174,11 @@
 
 						<h4 class="align-center"><b>Biosignals:</b> decoding across days, tasks, and patients</h4>
 						<p>
-							<span class="image left"><img src="uploads/dbs.png" alt="" /></span>
+							<span class="image left"><img src="uploads/decoder.png" alt="" /></span>
 							Decoders of intracranial recordings are typically calibrated for each patient, since electrode locations and signal statistics differ across patients and days.
 							To avoid this calibration, I worked with clinicians to develop a zero-shot decoder, which uses optimal transport to align recordings from a new patient with those from previous patients.
 							In obsessive-compulsive disorder, where our clinical study linked prefrontal gamma activity to symptoms (<a href="https://www.medrxiv.org/content/10.64898/2026.10.19.26365556v1.full.pdf">medRxiv 2026</a>),
-							this decoder achieved an AUROC of 0.82 across days, 0.73 across patients, and 0.68 across tasks (unpublished preliminary results).
+							this decoder achieved an AUROC of 0.82 across days, 0.73 across patients, and 0.68 across tasks (preliminary results).
 							The decoder can run in real time on a single CPU core.
 						</p>
 						</div>
@@ -189,7 +189,7 @@
 
 						<h4 class="align-center"><b>Preference modeling:</b> reinforcement learning and game theory</h4>
 						<p>
-							<span class="image left"><img src="uploads/foraging.png" alt="" /></span>
+							<span class="image left"><img src="uploads/preference.png" alt="" /></span>
 							Priors from cognitive science can improve models of preferences and decisions. In two first-author papers, I developed such models using behavioral data from mice.
 							For single-agent decisions, I hypothesized that rewards are evaluated relative to their recent average.
 							The decision rule of the resulting average-reward reinforcement learning model explained stay-or-leave choices better than the classic rule (ΔAIC = −67; <a href="https://proceedings.neurips.cc/paper/2020/hash/da97f65bd113e490a5fab20c4a69f586-Abstract.html">NeurIPS 2020</a>).

@@ -117,8 +117,8 @@
 				<head>
 					<h2><b>Sergey Shuvaev, Ph.D.</b></h2>
 				</head>
+				<p style="margin-bottom: 0.75em;"><b>Machine learning scientist: time-series forecasting, biosignal decoding, preference modeling</b></p>
 				<p>
-					<b>Machine learning scientist: time-series forecasting, biosignal decoding, preference modeling</b><br>
 					I build machine learning models that forecast time series, decode biosignals, and infer preferences from choices.
 					At the <a href="https://www.upenn.edu/">University of Pennsylvania</a>, I co-led work on long-horizon time-series forecasting and, with clinicians, built decoders of intracranial recordings that transfer across days, tasks, and patients.
 					At <a href="http://cshl.edu/">Cold Spring Harbor Laboratory</a>, where I did my PhD research (math and physics), I modeled decisions with reinforcement learning and game theory.
@@ -173,7 +173,7 @@
 							Decoders of intracranial recordings are typically calibrated for each patient, since electrode locations and signal statistics differ across patients and days.
 							To avoid this calibration, I worked with clinicians to develop a zero-shot decoder, which uses optimal transport to align recordings from a new patient with those from previous patients.
 							In obsessive-compulsive disorder, where our clinical study linked prefrontal gamma activity to symptoms (<a href="https://www.medrxiv.org/content/10.64898/2026.10.19.26365556v1.full.pdf">medRxiv 2026</a>),
-							this decoder achieved an AUROC of 0.82 across days, 0.73 across patients, and 0.68 across tasks (preliminary results).
+							this decoder achieved an AUROC of 0.82 across days, 0.73 across patients, and 0.68 across tasks (unpublished preliminary results).
 							The decoder can run in real time on a single CPU core.
 						</p>
 						</div>
@@ -293,9 +293,9 @@
 								<h4><b><a href="https://arxiv.org/abs/2512.24898">PRISM: A hierarchical multiscale approach for time series forecasting</a></b></h4>
 								<p>arXiv, 2025 | Chen, Z., Andre, A., Ma, W., Knight, I., <b>Shuvaev, S.,</b> Dyer, E. | <a href="javascript:($('#prism').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
-							<p id="prism" style="display:none;">Time series are well-modeled in the wavelet domain, however, higher precision requires exponentially more features.
+							<p id="prism" style="display:none;">Time series are well-modeled in the wavelet domain; however, higher precision requires exponentially more features.
 								To prevent overfitting, we propose an encoder that combines wavelet features with importance scoring.
-								Our encoder shows SOTA results on the majority of 100+ tested datasets.</p>
+								Our encoder has the lowest error in 17 of 32 settings across 8 benchmarks.</p>
 
 							<header>
 								<h4><b>SCRyER: A scalable framework for forecasting neural population activity</b></h4>
@@ -308,8 +308,8 @@
 								<h4><b>MuLTA: Multi-level transport alignment for time-series domain generalization</b></h4>
 								<p>ICLR, 2027 | Ma, W., Chen, Z., Liu, R., <b>Shuvaev, S.,</b> Dyer, E  | <a href="javascript:($('#multa').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
-							<p id="multa" style="display:none;">Time-series data can come from devices with different properties. To jointly use such data, it should be unified for the model training.
-								We view this as an optimal transport problem, leading to improved domain generalization across clinically relevant biosignal benchmarks.</p>
+							<p id="multa" style="display:none;">Time-series data can come from devices with different properties. To use such data jointly, we align it across devices and people via optimal transport.
+								Our method ranks first among 24 methods on 30 tasks in sleep staging and wearable activity recognition, including recognition from EMG.</p>
 						</div>
 					</section>
 
@@ -377,14 +377,6 @@
 						</header>
 						<div class="content">
 							<header>
-								<h4><b>Training hypernetworks at scale</b></h4>
-								<p>In preparation | <a href="javascript:($('#hypernetworks').slideToggle('slow'))(jQuery)">summary</a></p>
-							</header>
-							<p id="hypernetworks" style="display:none;">Hypernetworks reduce a model's parameter count while maintaining its performance.
-								While geared at LLMs, hypernetworks have only been tested on toy tasks.
-								Here, in theory and experiment, we show a set of considerations for that makes such scaling computationally tractable and plausible.</p>
-
-							<header>
 								<h4><b><a href="https://www.pnas.org/doi/full/10.1073/pnas.2409160121">Encoding innate ability through a genomic bottleneck</a></b></h4>
 								<p>PNAS, 2024 | <b>Shuvaev, S.,</b> Lachi, D., Koulakov, A., and Zador, A. | <a href="javascript:($('#bottleneck').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
@@ -396,7 +388,16 @@
 								<p>PNAS, 2019 | <b>Shuvaev, S.,</b> Başerdem, B., Zador, A., and Koulakov, A. | <a href="javascript:($('#network_cloning').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
 							<p id="network_cloning" style="display:none;">Connections between neurons shape the experience and the innate abilities of a person. How do these connections unfold in the brain of a newborn?
-							Here we propose a theoretical model for such unfolding based on "barcodes" - the unique markers tagging individual neurons with distinct labels.</p>											
+							Here we propose a theoretical model for such unfolding based on "barcodes" - the unique markers tagging individual neurons with distinct labels.</p>
+							
+							<header>
+								<h4><b>Training hypernetworks at scale</b></h4>
+								<p>In preparation | <a href="javascript:($('#hypernetworks').slideToggle('slow'))(jQuery)">summary</a></p>
+							</header>
+							<p id="hypernetworks" style="display:none;">Hypernetworks reduce a model's parameter count while maintaining its performance.
+								While geared at LLMs, hypernetworks have mostly been tested on toy tasks.
+								Here, in theory and experiment, we study the conditions under which training them at scale becomes computationally tractable.</p>
+
 						</div>
 					</section>
 
@@ -407,13 +408,12 @@
 						</header>
 						<div class="content">
 							<header>
-								<h4><b>Modeling odor transport from jar to receptors</b></h4>
-								<p>In preparation | <a href="javascript:($('#odor_transport').slideToggle('slow'))(jQuery)">summary</a></p>
+								<h4><b><a href="https://proceedings.mlr.press/v97/tran19b.html">DeepNose: Using artificial neural networks to represent the space of odorants</a></b></h4>
+								<p>ICML, 2019 | Tran, N., Kepple, D., <b>Shuvaev, S.,</b> and Koulakov, A. | <a href="javascript:($('#deepnose').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
-							<p id="odor_transport" style="display:none;">Odor perception is hard to model because it's highly nonlinear and the data is sparse.
-								Here we use physics and chemistry to model the odor transport all the way to the nervous system.
-								We use these approximated neural inputs in deep learning and show improvement in predicting odor percepts.</p>
-
+							<p id="deepnose" style="display:none;">How to predict smell from the molecular structure of an odorant? Odorants hit the receptors at various angles, exposing various features of the molecule.
+							We reproduced this scheme in a convolutional network whose features outperform standard chemical descriptors in predicting odor perception.</p>				
+							
 							<header>
 								<h4><b><a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1012379">The primacy model and the structure of olfactory space</a></b></h4>
 								<p>PLOS Comp Bio, 2024 | Giaffar, H., <b>Shuvaev, S.,</b> Rinberg, D., and Koulakov, A. | <a href="javascript:($('#primacy').slideToggle('slow'))(jQuery)">summary</a></p>
@@ -422,11 +422,13 @@
 							We show that the odor identity is encoded in groups of first-responding cells and that the wiring of the fruit fly's brain supports the processing of this code.</p>
 
 							<header>
-								<h4><b><a href="https://proceedings.mlr.press/v97/tran19b.html">DeepNose: Using artificial neural networks to represent the space of odorants</a></b></h4>
-								<p>ICML, 2019 | Tran, N., Kepple, D., <b>Shuvaev, S.,</b> and Koulakov, A. | <a href="javascript:($('#deepnose').slideToggle('slow'))(jQuery)">summary</a></p>
+								<h4><b>Modeling odor transport from jar to receptors</b></h4>
+								<p>In preparation | <a href="javascript:($('#odor_transport').slideToggle('slow'))(jQuery)">summary</a></p>
 							</header>
-							<p id="deepnose" style="display:none;">How to predict smell knowing the molecular structure of an odorant? In human, odorants hit the smell receptors at various angles exposing various features of the molecule.
-							We reproduced this scheme in a convolutional network to set the state-of-the-art for odor classification performance.</p>											
+							<p id="odor_transport" style="display:none;">Odor perception is hard to model because it's highly nonlinear and the data is sparse.
+								Here we use physics and chemistry to model the odor transport all the way to the nervous system.
+								We use these approximated neural inputs in deep learning and show improvement in predicting odor percepts.</p>
+
 						</div>
 					</section>
 
@@ -552,7 +554,7 @@
 
 				function start() {
 					stop();
-					timer = setInterval(nextSlide, AUTOSCROLL_MS);
+					// timer = setInterval(nextSlide, AUTOSCROLL_MS);
 				}
 				function stop() {
 					if (timer) { clearInterval(timer); timer = null; }
